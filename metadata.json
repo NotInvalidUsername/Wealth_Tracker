@@ -1,0 +1,6 @@
+{
+  "name": "Clarity Wealth",
+  "description": "A refined corporate modern financial dashboard with real-time analytics, wealth progression, and transaction tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
